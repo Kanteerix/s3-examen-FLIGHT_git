@@ -1,28 +1,20 @@
 <?php
+require 'vendor/autoload.php';
 
-/*
- * FlightPHP Framework
- * @copyright   Copyright (c) 2024, Mike Cao <mike@mikecao.com>, n0nag0n <n0nag0n@sky-9.com>
- * @license     MIT, http://flightphp.com/license
-                                                                  .____   __ _
-     __o__   _______ _ _  _                                     /     /
-     \    ~\                                                  /      /
-       \     '\                                         ..../      .'
-        . ' ' . ~\                                      ' /       /
-       .  _    .  ~ \  .+~\~ ~ ' ' " " ' ' ~ - - - - - -''_      /
-      .  <#  .  - - -/' . ' \  __                          '~ - \
-       .. -           ~-.._ / |__|  ( )  ( )  ( )  0  o    _ _    ~ .
-     .-'                                               .- ~    '-.    -.
-    <                      . ~ ' ' .             . - ~             ~ -.__~_. _ _
-      ~- .       N121PP  .          . . . . ,- ~
-            ' ~ - - - - =.   <#>    .         \.._
-                        .     ~      ____ _ .. ..  .- .
-                         .         '        ~ -.        ~ -.
-                           ' . . '               ~ - .       ~-.
-                                                       ~ - .      ~ .
-                                                              ~ -...0..~. ____
-   Cessna 402  (Wings)
-   by Dick Williams, rjw1@tyrell.net
-*/
-$ds = DIRECTORY_SEPARATOR;
-require(__DIR__. $ds . '..' . $ds . 'app' . $ds . 'config' . $ds . 'bootstrap.php');
+$pdo = new PDO('sqlite:livraison.db');
+$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+
+Flight::route('GET /tournees/nouvelle', function () use ($pdo) {
+    Flight::render('formulaire', [
+        'motos'    => $pdo->query('SELECT * FROM moto')->fetchAll(PDO::FETCH_ASSOC),
+        'livreurs' => $pdo->query('SELECT * FROM livreur')->fetchAll(PDO::FETCH_ASSOC),
+        'depots'   => $pdo->query('SELECT * FROM depot')->fetchAll(PDO::FETCH_ASSOC),
+        'zones'    => $pdo->query('SELECT * FROM zone')->fetchAll(PDO::FETCH_ASSOC),
+    ]);
+});
+
+Flight::route('POST /tournees/ajouter', function () {
+    var_dump(Flight::request()->data->getData()); // a remplacer par l'INSERT
+});
+
+Flight::start();
