@@ -4,7 +4,7 @@
 - motos
 - depots
 - zones
-- trajet
+- trajets
 - tournee
 - panne
 - taux_salaire
