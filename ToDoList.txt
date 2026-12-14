@@ -1,0 +1,10 @@
+# Les tables MySql:
+
+- livreurs
+- motos
+- depots
+- zones
+- trajet
+- tournee
+- panne
+- taux_salaire
