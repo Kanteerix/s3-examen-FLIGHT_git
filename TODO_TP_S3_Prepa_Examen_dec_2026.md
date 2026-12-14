@@ -22,7 +22,7 @@
 | Étudiant 2 : numéro étudiant | ETU004672 |
 | Étudiant 2 : user Git | fifa-rabemananjara|
 | SGBD choisi (MySQL ou PostgreSQL) | Mysql |
-| Lien du dépôt Git | |
+| Lien du dépôt Git | https://github.com/Kanteerix/s3-examen-FLIGHT_git |
 | Date de dernière mise à jour | |
 
 ## Avancement global
