@@ -1,3 +1,6 @@
+create database livreur_moto;
+use livreur_moto ;
+
 CREATE TABLE livreurs (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(50) NOT NULL
@@ -20,7 +23,7 @@ CREATE TABLE zones (
 );
 
 -- Distance connue à l'avance
-CREATE TABLE trajet (
+CREATE TABLE trajets (
     id INT PRIMARY KEY AUTO_INCREMENT,
     id_depot INT NOT NULL,
     id_zone INT NOT NULL,

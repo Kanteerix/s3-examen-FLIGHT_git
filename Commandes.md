@@ -5,5 +5,6 @@ composer create-project flightphp/skeleton ETU004662-ETU004672
 
 # Lancer :
 ```
-php -S localhost:8000
+cd ETU004662-ETU004672
+php -S localhost:8000 -t public public/index.php
 ```
