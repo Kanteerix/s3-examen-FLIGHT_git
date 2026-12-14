@@ -1,5 +1,5 @@
-create database livreur_moto;
-use livreur_moto ;
+create database livraison;
+use livraison;
 
 CREATE TABLE livreurs (
     id INT PRIMARY KEY AUTO_INCREMENT,
