@@ -8,3 +8,47 @@
 - tournee
 - panne
 - taux_salaire
+
+SUJET PROG :
+1- Class :
+    - Classe mere extends Mapping (Attributs)
+    - Classe fille extends Mapping
+        - trouverMere()
+    Les deux heritent Mapping
+    Mi-extends mere et Fille ny classe mais plus Mapping
+
+2- Generaliser les Affichages (tsikelikely)
+- page : fiche (x liste) : Affichaer les information stockees dans la base
+fiche.jsp?id=PERS001
+Attribut:Valeur
+Valable pour toutes les classes qui heritent de Mapping
+
+
+- page : fichen'ny mere fille 
+    - Information de la mere
+    - liste des filles
+
+
+3- Nom_table : Afaka ovaina selon notre necessite 
+    - Creer une vue pour avoir les valeurs (creer a la main)
+    - On ne peut pas faire insert, update dans une view
+    - ex : table Personne : id, nom, prenom, id_Class
+            table Class : cl1, cl2, cl3
+                        s1, s2, s3
+    create or replace view ... as(select (garder les noms des colonnes)) 
+    p.seNom_table
+-> Lasa valeurs sisa fa tsy misy id -> 
+
+
+b.getHtml(fiche);
+
+Exemple :
+    - ClassMere extends Mapping
+    - ClassFille extends Mapping
+
+    - Batiemnt extends ClassMere 
+        getStringHTMLFille
+    - Niveau extends ClassFille
+
+
+- FicheBatiments ... Misy liste des niveaux
