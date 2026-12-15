@@ -48,7 +48,7 @@ CREATE TABLE tournee (
     CONSTRAINT fk_tournee_moto FOREIGN KEY (id_moto) REFERENCES motos(id),
     CONSTRAINT fk_tournee_livreur FOREIGN KEY (id_livreur) REFERENCES livreurs(id),
     CONSTRAINT fk_tournee_trajet FOREIGN KEY (id_trajet) REFERENCES trajets(id)
-);
+); 
 
 CREATE TABLE panne (
     id INT PRIMARY KEY AUTO_INCREMENT,
