@@ -1,0 +1,7 @@
+CREATE TABLE etudiant (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nom TEXT NOT NULL,
+    prenom TEXT NOT NULL,
+    email TEXT NOT NULL,
+    promo TEXT NOT NULL
+}
