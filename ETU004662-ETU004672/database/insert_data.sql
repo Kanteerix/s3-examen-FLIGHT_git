@@ -19,7 +19,17 @@ INSERT INTO zones (nom) VALUES
   ('Analakely'), 
   ('Ivandry'), 
   ('Ankorondrano'),
-  ('Andoharanofotsy');
+  ('Andoharanofotsy'),
+  ('Antanimena'),
+  ('Tanjombato'),
+  ('Mahamasina'),
+  ('Ivato'),
+  ('Antaninarenina'),
+  ('Anjomakely'),
+  ('Andohatapenaka'),
+  ('Ambohimanarina'),
+  ('By-Pass'),
+  ('Andohalo');
 
 INSERT INTO trajets (id_depot, id_zone, distance_aller_km) VALUES
   (1, 1, 2.5), (1, 2, 7.0), (1, 3, 5.5),
