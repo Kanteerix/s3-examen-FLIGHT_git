@@ -1,5 +1,4 @@
 <?php
-
 declare(strict_types=1);
 
 namespace App\Controller;
@@ -12,20 +11,12 @@ use flight\Engine;
 
 class FormulaireController
 {
-    /** @var Engine<object> */
     private $app;
-    /** @var MotoModel */
     private $motos;
-    /** @var LivreurModel */
     private $livreurs;
-    /** @var DepotModel */
     private $depots;
-    /** @var ZoneModel */
     private $zones;
 
-    /**
-     * @param Engine<object> $app
-     */
     public function __construct(
         Engine $app,
         MotoModel $motos,
