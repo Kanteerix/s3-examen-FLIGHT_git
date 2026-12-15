@@ -10,19 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | P19/A|
+| Date du TD | 15 Decembre 2026|
+| Dépôt Git (URL) | https://github.com/Kanteerix/s3-examen-FLIGHT_git.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Kanteerix/s3-examen-FLIGHT_git.git |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | RAKOTONDRASOA | Anjaranirina Kanto Princia | ETU004662 | rakokanto007@gmail.com | Kanto RAKOTONDRASOA(rakokanto007@gmail.com) |
+| 2 | RABEMANANJARA | Fifaliana Fanjaniaina| ETU004672 | fifaliana.rf2@gmail.com | fifa-rabemananjara(fifaliana.rf2@gmail.com)|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
