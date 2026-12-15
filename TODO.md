@@ -3,7 +3,7 @@
     - (ok-Princia) Depot git
     - (ok-Princia) Projet Flight installe
 
-- database
+- database : 
     - les tables (create_tables.sql):   
         - (ok-Fifaliana) livreurs, motos, depots, zones,
             trajets, tournee, panne, taux_salaire
@@ -20,16 +20,13 @@
         - total mt_benefice par jour
         - tournees les plus rentables
 
-- affichage
+- affichage : 
     - tourneeForm.php :
         - formulaire de tournee (date et heure de debut,
         date et heure de fin, m_recette, mt_carburant)
         - controle des donnees inseres
     
-
-
-
-- fonctions
+- fonctions :
 
 
 ### A suivre : questions 5

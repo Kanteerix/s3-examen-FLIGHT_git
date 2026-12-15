@@ -9,7 +9,7 @@ use App\Model\MotoModel;
 use App\Model\ZoneModel;
 use flight\Engine;
 
-class FormulaireController
+class TourneeFormController
 {
     private $app;
     private $motos;
@@ -31,10 +31,10 @@ class FormulaireController
         $this->zones = $zones;
     }
 
-    // GET /formulaire : affiche le formulaire
+    // GET /tourneeForm : affiche le formulaire
     public function index(): void
     {
-        $this->app->render('formulaire', [
+        $this->app->render('tourneeForm', [
             'motos'    => $this->motos->findAll(),
             'livreurs' => $this->livreurs->findAll(),
             'depots'   => $this->depots->findAll(),
