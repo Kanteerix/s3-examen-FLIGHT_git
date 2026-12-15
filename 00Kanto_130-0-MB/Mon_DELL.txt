@@ -1,8 +1,0 @@
-- OS : Ubuntu 24.04.4 LTS
-- CPU : 13th Gen Intel(R) Core(TM) i5-1334
-- RAM : 8.0 GiB
-- GPU : 0000:00:02.0 VGA compatible controller: Intel Corporation Raptor Lake-P [UHD Graphics] (rev 04)
-- Stockage : 512.1 GB
-- Autonomie et etat de la batterie : ~6h
-
-Comment savoir - OS, - CPU, - RAM , - GPU , - Stockage, - Autonomie et etat de la batterie de son ordinateur sur ubuntu?
