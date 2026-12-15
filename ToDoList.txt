@@ -12,7 +12,14 @@
 SUJET PROG :
 1- Class :
     - Classe mere extends Mapping (Attributs)
+        String nom_classeFille ;
+        String nom_id_classFille ;
+        filles ;
+
+        setNomClasse Fille :
     - Classe fille extends Mapping
+        Mere 
+        getMere() ex : Dans niveau -> mahazo -> Batiment()
         - trouverMere()
     Les deux heritent Mapping
     Mi-extends mere et Fille ny classe mais plus Mapping
