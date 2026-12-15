@@ -5,50 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nouvelle tournée</title>
     <style>
-        :root {
-            --bg: #0f1419;
-            --panel: #1a2332;
-            --text: #e7ecf3;
-            --muted: #8b9bb4;
-            --accent: #3d8bfd;
-            --border: #2a3548;
-        }
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.5;
-            min-height: 100vh;
-        }
-        header {
-            border-bottom: 1px solid var(--border);
-            padding: 1rem 1.5rem;
-            background: var(--panel);
-        }
-        header .brand { font-weight: 700; letter-spacing: 0.02em; }
-        main { max-width: 720px; margin: 2rem auto; padding: 0 1.5rem; }
-        .card {
-            background: var(--panel);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 1.5rem;
-            margin-bottom: 1rem;
-        }
-        h1 { margin-top: 0; font-size: 1.75rem; }
- 
-        form label { display: block; margin-top: 1rem; font-weight: 600; }
-        form select, form input {
-            width: 100%; padding: .55rem; margin-top: .3rem;
-            background: #0b1018; color: var(--text);
-            border: 1px solid var(--border); border-radius: 6px;
-        }
-        form button {
-            margin-top: 1.5rem; width: 100%; padding: .7rem;
-            background: var(--accent); color: #fff; border: 0;
-            border-radius: 6px; cursor: pointer; font-size: 1rem;
-        }
     </style>
 </head>
 <body>

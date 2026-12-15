@@ -32,7 +32,7 @@ CREATE TABLE trajets (
     CONSTRAINT fk_trajet_zone FOREIGN KEY (id_zone) REFERENCES zones(id)
 );
 
-CREATE TABLE tournee (
+CREATE TABLE tournees (
     id INT PRIMARY KEY AUTO_INCREMENT,
     
     id_moto INT NOT NULL, /* FK */
@@ -50,7 +50,7 @@ CREATE TABLE tournee (
     CONSTRAINT fk_tournee_trajet FOREIGN KEY (id_trajet) REFERENCES trajets(id)
 ); 
 
-CREATE TABLE panne (
+CREATE TABLE pannes (
     id INT PRIMARY KEY AUTO_INCREMENT,
     id_moto INT NOT NULL,
     date_debut DATETIME NOT NULL,
