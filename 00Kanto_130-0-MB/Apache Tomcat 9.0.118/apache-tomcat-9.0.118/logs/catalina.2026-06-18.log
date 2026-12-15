@@ -1,0 +1,155 @@
+18-Jun-2026 04:41:28.062 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+18-Jun-2026 04:41:28.065 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:41:28.075 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+18-Jun-2026 04:41:28.155 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:41:28.171 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:41:36.381 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.118
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 1 2026 19:30:30 UTC
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.118.0
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.17.0-35-generic
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/lib/jvm/jdk-26.0.1-oracle-x64
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+18-Jun-2026 04:41:36.384 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+18-Jun-2026 04:41:36.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:41:36.385 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:41:36.395 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Jun-2026 04:41:36.395 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/conf/logging.properties
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Jun-2026 04:41:36.396 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+18-Jun-2026 04:41:36.397 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:41:36.397 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:41:36.397 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/temp
+18-Jun-2026 04:41:36.400 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Jun-2026 04:41:36.715 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:41:36.732 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [534] milliseconds
+18-Jun-2026 04:41:36.768 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+18-Jun-2026 04:41:36.768 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.118]
+18-Jun-2026 04:41:36.775 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/host-manager]
+18-Jun-2026 04:41:37.037 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/host-manager] has finished in [259] ms
+18-Jun-2026 04:41:37.038 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/manager]
+18-Jun-2026 04:41:37.064 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/manager] has finished in [26] ms
+18-Jun-2026 04:41:37.064 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/docs]
+18-Jun-2026 04:41:37.093 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/docs] has finished in [29] ms
+18-Jun-2026 04:41:37.094 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/ROOT]
+18-Jun-2026 04:41:37.109 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/ROOT] has finished in [14] ms
+18-Jun-2026 04:41:37.109 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/examples]
+18-Jun-2026 04:41:37.349 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/examples] has finished in [240] ms
+18-Jun-2026 04:41:37.353 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:41:37.364 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [630] milliseconds
+18-Jun-2026 04:44:35.581 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+18-Jun-2026 04:44:35.582 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:44:35.585 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+18-Jun-2026 04:44:35.610 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:44:35.621 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:44:45.453 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.118
+18-Jun-2026 04:44:45.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 1 2026 19:30:30 UTC
+18-Jun-2026 04:44:45.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.118.0
+18-Jun-2026 04:44:45.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.17.0-35-generic
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/lib/jvm/jdk-26.0.1-oracle-x64
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:44:45.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Jun-2026 04:44:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/conf/logging.properties
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:44:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 04:44:45.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/temp
+18-Jun-2026 04:44:45.472 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Jun-2026 04:44:45.802 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:44:45.825 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [538] milliseconds
+18-Jun-2026 04:44:45.892 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+18-Jun-2026 04:44:45.893 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.118]
+18-Jun-2026 04:44:45.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/host-manager]
+18-Jun-2026 04:44:46.270 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/host-manager] has finished in [363] ms
+18-Jun-2026 04:44:46.270 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/manager]
+18-Jun-2026 04:44:46.292 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/manager] has finished in [22] ms
+18-Jun-2026 04:44:46.292 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/docs]
+18-Jun-2026 04:44:46.316 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/docs] has finished in [24] ms
+18-Jun-2026 04:44:46.316 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/ROOT]
+18-Jun-2026 04:44:46.329 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/ROOT] has finished in [13] ms
+18-Jun-2026 04:44:46.330 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/examples]
+18-Jun-2026 04:44:46.508 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/examples] has finished in [178] ms
+18-Jun-2026 04:44:46.512 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 04:44:46.522 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [694] milliseconds
+18-Jun-2026 05:52:32.164 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+18-Jun-2026 05:52:32.172 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 05:52:32.201 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+18-Jun-2026 05:52:32.292 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 05:52:32.313 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 06:30:06.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.118
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 1 2026 19:30:30 UTC
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.118.0
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Linux
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            6.17.0-35-generic
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             /usr/lib/jvm/jdk-26.0.1-oracle-x64
+18-Jun-2026 06:30:06.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+18-Jun-2026 06:30:06.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+18-Jun-2026 06:30:06.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         /home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 06:30:06.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         /home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/conf/logging.properties
+18-Jun-2026 06:30:06.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118
+18-Jun-2026 06:30:06.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/temp
+18-Jun-2026 06:30:06.786 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Jun-2026 06:30:07.164 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 06:30:07.182 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [605] milliseconds
+18-Jun-2026 06:30:07.219 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+18-Jun-2026 06:30:07.220 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.118]
+18-Jun-2026 06:30:07.227 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/host-manager]
+18-Jun-2026 06:30:07.494 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/host-manager] has finished in [265] ms
+18-Jun-2026 06:30:07.495 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/manager]
+18-Jun-2026 06:30:07.523 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/manager] has finished in [27] ms
+18-Jun-2026 06:30:07.523 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/docs]
+18-Jun-2026 06:30:07.550 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/docs] has finished in [27] ms
+18-Jun-2026 06:30:07.550 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/ROOT]
+18-Jun-2026 06:30:07.567 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/ROOT] has finished in [17] ms
+18-Jun-2026 06:30:07.567 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/examples]
+18-Jun-2026 06:30:07.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/home/kanteerix/00Kanto/Apache Tomcat 9.0.118/apache-tomcat-9.0.118/webapps/examples] has finished in [201] ms
+18-Jun-2026 06:30:07.772 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 06:30:07.783 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [598] milliseconds
+18-Jun-2026 06:50:18.060 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+18-Jun-2026 06:50:18.061 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 06:50:18.064 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+18-Jun-2026 06:50:18.095 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+18-Jun-2026 06:50:18.107 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

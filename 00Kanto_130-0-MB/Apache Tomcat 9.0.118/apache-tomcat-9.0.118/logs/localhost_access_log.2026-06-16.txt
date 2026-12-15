@@ -1,0 +1,8 @@
+127.0.0.1 - - [16/Jun/2026:04:45:23 +0300] "GET /examples/Mon_TomCat/ HTTP/1.1" 404 780
+127.0.0.1 - - [16/Jun/2026:04:45:40 +0300] "GET /examples/Mon_TomCat/examples/ HTTP/1.1" 404 793
+127.0.0.1 - - [16/Jun/2026:04:45:49 +0300] "GET /examples/ HTTP/1.1" 200 1208
+127.0.0.1 - - [16/Jun/2026:04:45:52 +0300] "GET /examples/form_jsp/ HTTP/1.1" 200 930
+127.0.0.1 - - [16/Jun/2026:04:46:01 +0300] "GET /examples/form_jsp/formulaire.jsp?la_classe=Person HTTP/1.1" 500 5441
+127.0.0.1 - - [16/Jun/2026:04:49:49 +0300] "GET /examples/form_jsp/ HTTP/1.1" 200 930
+127.0.0.1 - - [16/Jun/2026:04:49:49 +0300] "GET /examples/form_jsp/ HTTP/1.1" 200 930
+127.0.0.1 - - [16/Jun/2026:04:49:50 +0300] "GET /examples/form_jsp/formulaire.jsp?la_classe=Person HTTP/1.1" 500 5441
