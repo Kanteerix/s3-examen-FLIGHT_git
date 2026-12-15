@@ -29,15 +29,15 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| 0. Préparation | 4 / 6 |
+| 1. Conception de la base | 7 / 8 |
+| 2. Jeu de données de test | 0 / 6 |
+| 3. Saisie des tournées | 0 / 5 |
+| 4. Requêtes : bénéfices et rentabilité | 0 / 6 |
+| 5. Pannes et disponibilité | 0 / 5 |
+| 6. Salaire des livreurs | 0 / 7 |
+| 7. Application web (Flight MVC) | 0 / 7 |
+| 8. Finalisation | 0 / 5 |
 
 ---
 
@@ -45,10 +45,10 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Dépôt Git créé et partagé avec l'enseignant | Princia | Fait | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Princia | Fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | Princia | Fait | Avec la commande "composer create-project flightphp/skeleton ETU004662-ETU004672", structure un peu tsy azo|
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Princia | Fait |.twig au debut mais change en .php |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Princia | Fait | beaucoup de changement|
+| [x] | Connexion à la base configurée et testée | Princia | Fait | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
