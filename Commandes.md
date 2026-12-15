@@ -15,7 +15,7 @@ ou php -S localhost:8000 -t public
 
 # A installer :
 ```
-sudo apt install php8.3-xml
+sudo apt install php8.3-xml+
 composer install
 ```
 composer install a besoin de sudo apt install php8.3-xml
